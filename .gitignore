@@ -1,15 +1,7 @@
-# Node modules
-node_modules/
-
-# Python cache
+.venv/
 __pycache__/
 *.pyc
-
-# Database
-db.sqlite3
-
-# Virtual env
-.venv/
-
-# Environment file
+.vscode/
 .env
+*.json
+db.sqlite3
