@@ -5,3 +5,5 @@ __pycache__/
 .env
 *.json
 db.sqlite3
+*.json
+firebase-adminsdk*.json
